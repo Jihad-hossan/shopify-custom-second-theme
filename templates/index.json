@@ -9,45 +9,10 @@
  */
 {
   "sections": {
-    "179723893643d065b6": {
-      "type": "_blocks",
-      "blocks": {
-        "ai_gen_block_b8f7327_TWRzYW": {
-          "type": "ai_gen_block_b8f7327",
-          "settings": {
-            "eyebrow": "The journal",
-            "heading": "Stories worth slowing down for",
-            "dek": "A thoughtful introduction that draws readers into the story.",
-            "body": "<p>Bring your collection to life with a considered editorial feature. Share the details, inspiration, and point of view behind the story.</p>",
-            "link_label": "Read the story",
-            "link_url": "",
-            "image_position": "right",
-            "desktop_width_percent": 100,
-            "heading_size": 65,
-            "background_color": "#F7F5F0",
-            "text_color": "#222222",
-            "accent_color": "#684A38"
-          },
-          "blocks": {}
-        }
-      },
-      "block_order": [
-        "ai_gen_block_b8f7327_TWRzYW"
-      ],
-      "settings": {}
-    },
     "hero-banner": {
       "type": "hero-banner",
       "settings": {}
-    },
-    "main": {
-      "type": "header",
-      "settings": {}
     }
   },
-  "order": [
-    "main",
-    "179723893643d065b6",
-    "hero-banner"
-  ]
+  "order": ["hero-banner"]
 }
