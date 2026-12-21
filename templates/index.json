@@ -11,8 +11,12 @@
   "sections": {
     "hero-banner": {
       "type": "hero-banner",
-      "settings": {}
+      "settings": {
+        "image": "shopify://shop_images/business-meeting-over-coffee.jpg"
+      }
     }
   },
-  "order": ["hero-banner"]
+  "order": [
+    "hero-banner"
+  ]
 }
