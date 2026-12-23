@@ -1,1 +1,75 @@
-[]
+[
+    {
+        "name": "Layout",
+        "settings": [
+            {
+                "type": "range",
+                "id": "page_width",
+                "label": "Page Width",
+                "min": 300,
+                "max": 2400,
+                "step": 100,
+                "default": 1000
+            },
+            {
+                "type": "header",
+                "content": "Typgraphy"
+            },
+            {
+            "type": "range",
+            "id": "font_size",
+            "min": 12,
+            "max": 24,
+            "step": 1,
+            "unit": "px",
+            "label": "Font size",
+            "default": 16
+            },
+            {
+            "type": "select",
+            "id": "vertical_alignment",
+            "label": "Vertical alignment",
+            "options": [
+                {
+                "value": "top",
+                "label": "Top"
+                },
+                {
+                "value": "middle",
+                "label": "Middle"
+                },
+                {
+                "value": "bottom",
+                "label": "Bottom"
+                }
+            ],
+            "default": "middle"
+            },
+            {
+                "type": "header",
+                "content": "Page Padding",
+                "info": "This is a group of settings for Page Padding"
+            },
+            {
+                "type": "range",
+                "id": "mobile_page_padding",
+                "label": "Mobile Page Padding",
+                "min": 0,
+                "max": 100,
+                "step": 20,
+                "unit": "px",
+                "default": 20
+            },
+            {
+                "type": "range",
+                "id": "desktop_page_padding",
+                "label": "Desktop Page Padding",
+                "min": 0,
+                "max": 200,
+                "step": 20,
+                "unit": "px",
+                "default": 20
+            }
+        ]
+    }
+]
