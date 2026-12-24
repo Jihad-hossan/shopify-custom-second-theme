@@ -9,8 +9,14 @@
  */
 {
   "current": {
-    "page_width": 1700,
+    "page_width": 700,
     "mobile_page_padding": 100,
+    "heading_font": "abril_fatface_n4",
     "content_for_index": []
+  },
+  "presets": {
+    "Default": {
+      "page_width": 700,
+    }
   }
 }

@@ -69,6 +69,27 @@
                 "step": 20,
                 "unit": "px",
                 "default": 20
+            },
+        ]
+    },
+    {
+        "name": "Custom Typo",
+        "settings": [
+            {
+                "type": "header",
+                "content": "Font Picker"
+            },
+            {
+                "type": "font_picker",
+                "id": "heading_font",
+                "label": "Heading font",
+                "default": "helvetica_n4"
+            },
+            {
+                "type": "font_picker",
+                "id": "body_font",
+                "label": "Body Font",
+                "default": "inter_n5"            
             }
         ]
     }

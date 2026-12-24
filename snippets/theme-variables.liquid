@@ -1,0 +1,10 @@
+{% style %}
+  {
+    :root{
+        --page_width: {{ settings.page_width | divided_by: 16.0 }}rem;
+        --font_size: {{ settings.font_size }}px;
+        --mobile_page_padding: {{ settings.mobile_page_padding }}px;
+        --heading_font: {{ settings.heading_font | font_face: font_display: "swap" }}, {{ settings.heading_font.fallback_families }}
+    }
+  }
+{% endstyle %}
